@@ -1,0 +1,8 @@
+{
+  "name": "FAFI DESIGN",
+  "description": "Premium luxury handbags, men\u0027s leather briefcases, and refined travel accessories crafted for every journey.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
